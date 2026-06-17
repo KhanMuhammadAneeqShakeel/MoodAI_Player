@@ -1,0 +1,8 @@
+gradio
+ultralytics
+opencv-python-headless
+pygame
+RPLCD
+pi5neo
+gpiozero
+lgpio
